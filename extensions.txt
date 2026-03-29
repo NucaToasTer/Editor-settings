@@ -1,0 +1,16 @@
+aaron-bond.better-comments
+akamud.vscode-theme-onedark
+bmewburn.vscode-intelephense-client
+cweijan.dbclient-jdbc
+cweijan.vscode-mysql-client2
+esbenp.prettier-vscode
+fabiospampinato.vscode-todo-plus
+formulahendry.code-runner
+ms-dotnettools.csdevkit
+ms-dotnettools.csharp
+ms-dotnettools.vscode-dotnet-runtime
+ms-vscode.cpptools
+ms-vscode.live-server
+ritwickdey.liveserver
+vadimcn.vscode-lldb
+xdebug.php-debug
